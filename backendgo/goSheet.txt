@@ -1,0 +1,6 @@
+// To run Golang 
+go run cmd/main.go
+
+// To Merapikan Code 
+go fmt ./...
+
